@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>socoo123 的个人主页</title>
+  <meta name="description" content="socoo123 的个人学习站点，从系统设计、算法练习和编程课程，到架构读书笔记、工作英语和投资入门。">
+  <link rel="canonical" href="https://socoo123.github.io/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    if (localStorage.getItem('socoo123:theme') === 'light') document.documentElement.dataset.theme = 'light';
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="home.js" defer></script>
+</head>
+<body id="top">
+  <svg width="0" height="0" class="sprites" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <div class="masthead">
+    <img class="terrain" src="assets/terrain.webp" width="2240" height="900" alt="" fetchpriority="high">
+    <header class="wrap">
+      <a href="./" class="brand" aria-label="socoo123 首页">
+        <img src="assets/mark.svg" alt="" width="40" height="40">
+      </a>
+      <nav aria-label="个人账号">
+        <a href="https://github.com/socoo123" target="_blank" rel="me noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .297a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.48 11.48 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.38.82 1.11.82 2.24v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .297Z"/></svg>
+          GitHub <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <button id="theme" type="button" aria-label="深色模式" aria-pressed="false" hidden>
+          <svg class="line moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.2A9 9 0 1 1 10.8 3.1a7 7 0 0 0 10.1 10.1Z"/></svg>
+          <svg class="line sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4m0-15.6-1.4 1.4M5.6 18.4l-1.4 1.4"/></svg>
+        </button>
+      </nav>
+    </header>
+    <div class="intro wrap">
+      <h1>socoo123</h1>
+      <p>记录编程实践、系统设计与阅读思考。</p>
+    </div>
+  </div>
+
+  <main class="wrap" aria-label="学习站点">
+    <div class="tools" hidden>
+      <div class="categories" role="group" aria-label="按主题筛选">
+        <button type="button" data-group="all" aria-pressed="true">全部站点 <span id="count"></span></button>
+        <button type="button" data-group="cs" aria-pressed="false">计算机基础</button>
+        <button type="button" data-group="dev" aria-pressed="false">编程与工具</button>
+        <button type="button" data-group="life" aria-pressed="false">阅读与成长</button>
+      </div>
+      <label class="search">
+        <svg class="line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+        <input type="search" placeholder="搜索站点" aria-label="搜索站点" aria-keyshortcuts="/" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <output class="sr-only" aria-live="polite"></output>
+    <div class="directory">
+      <a data-group="cs" href="https://socoo123.github.io/system_design_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#architecture"/></svg>
+        <div><h2>系统设计蓝图</h2><p>跟着请求路径看懂分布式系统，拆解架构设计中的取舍。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="life" href="https://socoo123.github.io/book_reading_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#books"/></svg>
+        <div><h2>架构提升读书笔记</h2><p>逐章精读技术书，用图解和案例串起书里的关键问题。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="cs" href="https://socoo123.github.io/algorithm_pratices_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#algorithm"/></svg>
+        <div><h2>算法刷题进行时</h2><p>按专题练习算法题，对照《算法导论》复习解题思路。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="cs" href="https://socoo123.github.io/course_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#courses"/></svg>
+        <div><h2>自修大学</h2><p>跟着 MIT、CMU 和斯坦福的课表，读中文译稿，做配套实验。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="dev" href="https://socoo123.github.io/es_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#search"/></svg>
+        <div><h2>Elasticsearch 学习站</h2><p>从旅游搜索应用入手，沿着一次查询读懂搜索引擎源码。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="dev" href="https://socoo123.github.io/vim_study/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#vim"/></svg>
+        <div><h2>Vim 修炼场</h2><p>用按键回放和小练习，掌握 VS Code 和 IDEA 里的 Vim 操作。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="dev" href="https://socoo123.github.io/js_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#javascript"/></svg>
+        <div><h2>从 Java 到 JavaScript</h2><p>做一个库存应用，从浏览器基础一路学到 React 和 SAP UI5。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="dev" href="https://socoo123.github.io/ts_learn_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#typescript"/></svg>
+        <div><h2>TypeScript 学习</h2><p>在浏览器里修改、转译和运行代码，观察类型检查的结果。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="dev" href="https://socoo123.github.io/python_learning/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#python"/></svg>
+        <div><h2>Python 全栈学习</h2><p>沿课程地图读 Python 教程，在配套代码仓库里动手写作业。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="dev" href="https://socoo123.github.io/web3_study_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#chain"/></svg>
+        <div><h2>链上开发手册</h2><p>从一笔找零开始，用 Java 核对交易回执，搭建收款对账台。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="life" href="https://socoo123.github.io/english_speaking_improve/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#english"/></svg>
+        <div><h2>码农口语提升指南</h2><p>看视频，练习用英语开会、讲方案、做技术分享和面试。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a data-group="life" href="https://socoo123.github.io/stock_web/" target="_blank" rel="noopener">
+        <svg class="art" aria-hidden="true"><use href="assets/sites.svg#investing"/></svg>
+        <div><h2>股票投资启蒙课</h2><p>从第一次下单到读财报、算仓位，学习如何识别投资风险。</p></div>
+        <svg class="line" aria-hidden="true"><use href="#out"/></svg>
+      </a>
+    </div>
+    <div class="empty" hidden>
+      <p>没找到匹配的站点</p>
+      <button type="button">清除筛选，查看全部站点</button>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a href="https://github.com/socoo123/socoo123_page" target="_blank" rel="noopener">本站源码 <svg class="line" aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="#top">回到顶部 <svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+  </footer>
+</body>
+</html>
